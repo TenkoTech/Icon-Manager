@@ -1,0 +1,116 @@
+{
+  "id": "tenko.panel.icons",
+  "name": "Icon Manager quick actions",
+  "version": "0.4.2",
+  "description": "Arrange the Icon Manager. Choose the tab order and the tab it opens on, how the library is grouped, which details show and in what order, where Recently Added sits, the row tools, and the maker's fields and Save buttons. Tenko keeps every icon and runs every save, copy, rename and delete.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "icons"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Icon Manager quick actions",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "browse",
+          "options": [
+            {
+              "value": "browse",
+              "label": "Browse and create"
+            },
+            {
+              "value": "make",
+              "label": "Create and organize"
+            },
+            {
+              "value": "dock",
+              "label": "Group by source"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "organizer",
+              "label": "Library"
+            },
+            {
+              "value": "maker",
+              "label": "Maker"
+            },
+            {
+              "value": "top",
+              "label": "Tabs above"
+            },
+            {
+              "value": "bottom",
+              "label": "Tabs below"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "icon-manager",
+      "description": "Browse the icon library and find controls to organize, create or rename an icon.",
+      "keywords": [
+        "icon manager",
+        "icon library",
+        "icon maker",
+        "organize icons",
+        "recent icons"
+      ],
+      "domains": [
+        "settings",
+        "navigation"
+      ]
+    }
+  }
+}
