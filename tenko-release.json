@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.icons",
-  "tag": "v0.4.2",
+  "tag": "v0.4.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2228,
-      "sha256": "3105d4eebf46fa55c68d129722798aa38d75e70424df610412f56d01b6b58049"
+      "sha256": "bd8bd419e9749b93c2363505ffc2f51dda8f58a4f9ff96e5a85017c51a16f79f"
     },
     {
       "path": "manifest.json",
-      "bytes": 2932,
-      "sha256": "8e5dab67e84056600e709fbc062632c51b8e2f58f08bb4ccb8545cc441b5a24d"
+      "bytes": 3098,
+      "sha256": "863a710bb054df6364ce97a18aa87d533b11ffc10bebbb14180af8a6fece13ae"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "0015525f5a88c04f54a52469c5fe012596f234cbf113ec6f42c3488fd8c0f75a.json",
-      "bytes": 31447,
-      "sha256": "0015525f5a88c04f54a52469c5fe012596f234cbf113ec6f42c3488fd8c0f75a"
+      "path": "5fd46cf82b1d485c8816d7d86419f6aaee06d7d3b785e3e9dee3bd214a6b2d44.json",
+      "bytes": 31642,
+      "sha256": "5fd46cf82b1d485c8816d7d86419f6aaee06d7d3b785e3e9dee3bd214a6b2d44"
     },
     {
-      "path": "tenko.panel.icons-0.4.2.tar.gz",
-      "bytes": 70626,
-      "sha256": "4dd12f04f388fe193b5303bb4c2b52d40244c9c6bf2018ecc0406d674d3aaceb"
+      "path": "tenko.panel.icons-0.4.3.tar.gz",
+      "bytes": 70700,
+      "sha256": "31abeaccff30e1a083999394deb11cc717228b9cc53154384d00c41d317bb1ae"
     }
   ]
 }

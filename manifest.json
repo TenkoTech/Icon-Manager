@@ -1,9 +1,22 @@
 {
   "id": "tenko.panel.icons",
   "name": "Icon Manager quick actions",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Icon Manager. Choose the tab order and the tab it opens on, how the library is grouped, which details show and in what order, where Recently Added sits, the row tools, and the maker's fields and Save buttons. Tenko keeps every icon and runs every save, copy, rename and delete.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ],
+    "optional": [
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
